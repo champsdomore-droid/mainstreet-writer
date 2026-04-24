@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MainStreet Writer | LinkedIn Ghostwriting for Small Business</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background: #fafafa;
+        }
+        .container { max-width: 700px; margin: 0 auto; padding: 20px; }
+        
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 80px 20px 60px;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+            margin-top: 40px;
+        }
+        .badge {
+            display: inline-block;
+            background: #e8f5e9;
+            color: #2e7d32;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 24px;
+        }
+        h1 {
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            letter-spacing: -1px;
+        }
+        .hero p {
+            font-size: 20px;
+            color: #666;
+            max-width: 500px;
+            margin: 0 auto 32px;
+        }
+        
+        /* CTA */
+        .cta {
+            background: #1a1a1a;
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            text-align: center;
+        }
+        .cta h2 { font-size: 24px; margin-bottom: 8px; }
+        .cta p { color: #999; margin-bottom: 20px; }
+        
+        .waitlist-form {
+            display: flex;
+            gap: 12px;
+            max-width: 400px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .waitlist-form input {
+            flex: 1;
+            min-width: 200px;
+            padding: 14px 18px;
+            border: 2px solid #333;
+            border-radius: 8px;
+            font-size: 16px;
+            outline: none;
+        }
+        .waitlist-form input:focus { border-color: #666; }
+        .waitlist-form button {
+            background: #1a1a1a;
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .waitlist-form button:hover { background: #333; }
+        
+        /* Social proof */
+        .proof {
+            margin-top: 60px;
+            padding: 40px;
+            text-align: center;
+        }
+        .proof h3 {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #999;
+            margin-bottom: 24px;
+        }
+        .proof-stats {
+            display: flex;
+            justify-content: center;
+            gap: 48px;
+            flex-wrap: wrap;
+        }
+        .stat strong { display: block; font-size: 36px; font-weight: 700; }
+        .stat span { color: #666; font-size: 14px; }
+        
+        /* Problem/Solution */
+        .features {
+            margin-top: 60px;
+            background: white;
+            padding: 48px;
+            border-radius: 16px;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+        }
+        .features h2 { text-align: center; margin-bottom: 32px; font-size: 28px; }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 32px;
+        }
+        .feature h4 { font-size: 18px; margin-bottom: 8px; }
+        .feature p { color: #666; font-size: 15px; }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #999;
+            font-size: 14px;
+        }
+        
+        /* Success state */
+        .success {
+            display: none;
+            background: #e8f5e9;
+            color: #2e7d32;
+            padding: 16px;
+            border-radius: 8px;
+            margin-top: 16px;
+        }
+        .success.show { display: block; }
+        
+        @media (max-width: 600px) {
+            h1 { font-size: 32px; }
+            .hero p { font-size: 17px; }
+            .features { padding: 32px 24px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <span class="badge">Coming Soon</span>
+            <h1>LinkedIn Content That Sounds Like You</h1>
+            <p>Professional ghostwriting for small business owners and service professionals. Build your authority without writing it yourself.</p>
+            
+            <div class="cta">
+                <h2>Join the Waitlist</h2>
+                <p>Get early access + launch pricing when we open.</p>
+                <form class="waitlist-form" action="mailto:plainnumber664@agentmail.to?subject=Waitlist Signup" method="post" enctype="text/plain">
+                    <input type="email" name="email" placeholder="Enter your email" required>
+                    <button type="submit">Join Waitlist</button>
+                </form>
+                <div class="success">You're on the list! We'll be in touch.</div>
+            </div>
+        </div>
+        
+        <div class="proof">
+            <h3>Why This Matters</h3>
+            <div class="proof-stats">
+                <div class="stat">
+                    <strong>97%</strong>
+                    <span>of buyers research you online first</span>
+                </div>
+                <div class="stat">
+                    <strong>4.2B</strong>
+                    <span>ghostwriting market (growing 12%/year)</span>
+                </div>
+                <div class="stat">
+                    <strong>$2,800+</strong>
+                    <span>average monthly ghostwriter cost</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="features">
+            <h2>Why MainStreet Writer?</h2>
+            <div class="feature-grid">
+                <div class="feature">
+                    <h4>Built for Main Street</h4>
+                    <p>We don't charge enterprise prices. Small business owners get premium ghostwriting at accessible rates.</p>
+                </div>
+                <div class="feature">
+                    <h4>Your Voice, Not Ours</h4>
+                    <p>We capture how you actually talk. No corporate speak. No AI detection issues. Just you.</p>
+                </div>
+                <div class="feature">
+                    <h4>Simple Process</h4>
+                    <p>DM us your ideas. We write. You approve. That's it. No complicated workflows or endless revisions.</p>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2026 MainStreet Writer. All rights reserved.</p>
+        </footer>
+    </div>
+    
+    <script>
+        // Add simple success message on submit
+        document.querySelector('.waitlist-form').addEventListener('submit', function(e) {
+            // Let the form submit to mailto first
+            setTimeout(() => {
+                this.querySelector('button').textContent = 'Joined!';
+                this.querySelector('button').disabled = true;
+            }, 100);
+        });
+    </script>
+</body>
+</html>
